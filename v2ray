@@ -1,0 +1,150 @@
+Update Server :
+
+
+apt update && apt upgrade -y
+
+apt install curl socat -y
+
+
+
+SSL Certificate :
+
+
+apt-get install certbot -y
+
+certbot certonly --standalone --agree
+
+
+pannel 3x-ui :
+
+
+bash <(curl -Ls https://raw.githubusercontent.com/mhsanaei/3x-ui/master/install.sh)
+
+
+Pannel alireza x-ui :
+
+
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh)
+
+
+pannel English x-ui :
+
+
+bash <(curl -Ls https://raw.githubusercontent.com/NidukaAkalanka/x-ui-english/master/install.sh)
+
+
+SSL Certificate Pannel :
+
+
+/etc/letsencrypt/live//fullchain.pem
+
+/etc/letsencrypt/live//privkey.pem
+
+
+Fastly VCL :
+
+
+if (req.http.upgrade) {
+ return (upgrade);
+}
+
+
+My Visa Card :
+
+4937280062974298
+02/27
+147
+
+
+Opne Vpn Script :
+
+
+sudo apt update
+
+sudo apt upgrade
+
+echo "deb [signed-by=/etc/apt/keyrings/openvpn-as.gpg.key] http://as-repository.openvpn.net/as/debian $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/openvpn-as.list
+
+
+wget --quiet -O - https://as-repository.openvpn.net/as-repo-public.gpg | sudo tee /etc/apt/keyrings/openvpn-as.gpg.key
+
+
+sudo apt install apt-transport-https ca-certificates
+
+
+
+
+V2Ray Pannel :
+
+
+
+(1) Update Server :
+
+
+
+apt update && apt upgrade -y
+
+
+
+apt install curl socat -y
+
+
+
+(2) SSL Certificate :
+
+
+
+curl https://get.acme.sh | sh
+
+
+
+~/.acme.sh/acme.sh --set-default-ca --server letsencrypt
+
+
+
+~/.acme.sh/acme.sh --register-account -m bdimran016@gmail.com
+
+
+
+~/.acme.sh/acme.sh --issue -d hygfd.etydevew.pw --standalone
+
+
+
+~/.acme.sh/acme.sh --installcert -d hygfd.etydevew.pw --key-file /root/private.key --fullchain-file /root/cert.crt
+
+
+
+(3) English x-ui pannel :
+
+
+
+bash <(curl -Ls https://raw.githubusercontent.com/NidukaAkalanka/x-ui-english/master/install.sh)
+
+
+(4) Certificate pannel :
+
+
+/root/cert.crt
+
+
+/root/private.key
+
+
+
+
+
+
+
+
+
+
+_____________________________Thank You_____________________________
+
+
+
+
+
+
+
+
+

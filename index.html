@@ -1,0 +1,657 @@
+ 	
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1, maximum-scale=1, shrink-to-fit=no" name="viewport">
+    <title>Imran APK Store</title>
+    <link rel="shortcut icon" href="https://imranvpn.com/site_logo.png" type="image/x-icon">
+    <link rel="icon" href="https://imranvpn.com/site_logo.png" type="image/x-icon">
+
+    <!-- Bootstrap core CSS -->
+    <link href="dist/landing/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="dist/landing/assets/css/fontawesome.css">
+    <link rel="stylesheet" href="dist/landing/assets/css/templatemo-lugx-gaming10.css">
+    <link rel="stylesheet" href="dist/landing/assets/css/owl.css">
+    <link rel="stylesheet" href="dist/landing/assets/css/animate.css">
+    <link rel="stylesheet" href="swiper%407.4.1/swiper-bundle.min.css">
+    <style>
+.btn-circle.btn-sm{
+    width:50px;height:50px;
+    padding:7px 10px;
+    border-radius:25px;
+    font-size:10px;
+    text-align:center;
+    position:fixed;
+    bottom:8px;right:8px
+}
+
+.username-class:hover {
+  cursor: pointer;
+}
+
+.hehe{
+    color:#ffff;
+    background-image:-webkit-linear-gradient(30deg,#f35626,#feab3a);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    -webkit-animation:10s linear infinite hue
+}
+
+.navbar .nav-link.nav-link-user img {
+    border: 1px solid #E5E4E2;
+    height: 30px;
+}
+
+.profile-widget-picture1 {
+    border: 1px solid #E5E4E2;
+    height: 50px;
+}
+
+.site-logo-image {
+    border: 1px solid #E5E4E2;
+    height: 65px;
+}
+
+.imgz-container1 {
+  width: 50; /*any size*/
+  height: 50; /*any size*/
+  display: inline-block;
+}
+
+.imgz-container2 {
+  width: 65; /*any size*/
+  height: 65; /*any size*/
+  display: inline-block;
+}
+
+.imgz-container {
+  width: 200px; /*any size*/
+  height: 200px; /*any size*/
+  display: inline-block;
+}
+
+.object-fit-cover {
+  border: 2px solid #E5E4E2;
+  border-radius: 50%;  
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /*magic*/
+}
+
+.user-item img {
+    padding-left: 0px !important; 
+    padding-right: 0px !important;
+}
+
+.notice-dropdown {
+    max-height: 300px;
+    overflow: scroll;
+}
+
+.avatar{
+    background: none !important;
+}
+
+.swal-content {
+    word-wrap: break-word !important;
+}
+
+.input-file { visibility: hidden; position: absolute;}
+
+@-webkit-keyframes hue{
+    from{
+        -webkit-filter:hue-rotate(0deg)
+    }
+    to{
+        -webkit-filter:hue-rotate(-360deg)
+        
+    }
+    
+}
+
+/* width */
+    ::-webkit-scrollbar {
+       width: 5px;
+    }
+/* Track */
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+   }
+
+/* Handle */
+   ::-webkit-scrollbar-thumb {
+      background: #bec4c4;
+   }
+
+/* Handle on hover */
+    ::-webkit-scrollbar-thumb:hover {
+       background: #555;
+   }
+   
+   #loading {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 100;
+  background-color: #fff;
+  z-index: 99999;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+@-webkit-keyframes building-blocks {
+  0%,
+  20% {
+    opacity: 0;
+    -webkit-transform: translateY(-300%);
+            transform: translateY(-300%); }
+  30%,
+  70% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+            transform: translateY(0); }
+  90%,
+  100% {
+    opacity: 0;
+    -webkit-transform: translateY(300%);
+            transform: translateY(300%); } }
+@keyframes building-blocks {
+  0%,
+  20% {
+    opacity: 0;
+    -webkit-transform: translateY(-300%);
+            transform: translateY(-300%); }
+  30%,
+  70% {
+    opacity: 1;
+    -webkit-transform: translateY(0);
+            transform: translateY(0); }
+  90%,
+  100% {
+    opacity: 0;
+    -webkit-transform: translateY(300%);
+            transform: translateY(300%); } }
+
+.building-blocks {
+  position: relative}
+  .building-blocks div {
+    height: 20px;
+    position: absolute;
+    width: 20px; }
+    .building-blocks div:after {
+      -webkit-animation: building-blocks 2.1s ease infinite backwards;
+              animation: building-blocks 2.1s ease infinite backwards;
+      background: #000000;
+      content: '';
+      display: block;
+      height: 20px;
+      width: 20px; }
+    .building-blocks div:nth-child(1) {
+      -webkit-transform: translate(-50%, -50%) translate(60%, 120%);
+              transform: translate(-50%, -50%) translate(60%, 120%); }
+    .building-blocks div:nth-child(2) {
+      -webkit-transform: translate(-50%, -50%) translate(-60%, 120%);
+              transform: translate(-50%, -50%) translate(-60%, 120%); }
+    .building-blocks div:nth-child(3) {
+      -webkit-transform: translate(-50%, -50%) translate(120%, 0);
+              transform: translate(-50%, -50%) translate(120%, 0); }
+    .building-blocks div:nth-child(4) {
+      -webkit-transform: translate(-50%, -50%);
+              transform: translate(-50%, -50%); }
+    .building-blocks div:nth-child(5) {
+      -webkit-transform: translate(-50%, -50%) translate(-120%, 0);
+              transform: translate(-50%, -50%) translate(-120%, 0); }
+    .building-blocks div:nth-child(6) {
+      -webkit-transform: translate(-50%, -50%) translate(60%, -120%);
+              transform: translate(-50%, -50%) translate(60%, -120%); }
+    .building-blocks div:nth-child(7) {
+      -webkit-transform: translate(-50%, -50%) translate(-60%, -120%);
+              transform: translate(-50%, -50%) translate(-60%, -120%); }
+  .building-blocks div:nth-child(1):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.15s;
+            animation-delay: 0.15s; }
+  .building-blocks div:nth-child(2):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.3s;
+            animation-delay: 0.3s; }
+  .building-blocks div:nth-child(3):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.45s;
+            animation-delay: 0.45s; }
+  .building-blocks div:nth-child(4):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.6s;
+            animation-delay: 0.6s; }
+  .building-blocks div:nth-child(5):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.75s;
+            animation-delay: 0.75s; }
+  .building-blocks div:nth-child(6):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 0.9s;
+            animation-delay: 0.9s; }
+  .building-blocks div:nth-child(7):after {
+      background-color:var(--primary);
+    -webkit-animation-delay: 1.05s;
+            animation-delay: 1.05s; }
+            
+.profilepic {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #111;
+}
+
+.profilepic:hover .profilepic__content {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.profilepic:hover .profilepic__image {
+  opacity: .5;
+}
+
+.profilepic__image {
+  object-fit: cover;
+  opacity: 1;
+  transition: opacity .2s ease-in-out;
+  float: none;
+}
+
+.profilepic__content {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  opacity: 0;
+  transition: opacity .2s ease-in-out;
+}
+
+.profilepic__icon {
+  color: white;
+  padding-bottom: 8px;
+}
+
+.profilepic__icon .fas {
+  font-size: 20px;
+}
+
+.profilepic__text {
+  text-transform: uppercase;
+  font-size: 12px;
+  width: 50%;
+  text-align: center;
+}
+
+.footer-copy {
+    background-color: #0a53be;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    padding: .5rem;
+}
+
+.most-played .main-button1 {
+    margin-top: 32px;
+    text-align: right;
+}
+
+.main-button1 a {
+    display: inline-block;
+    background-color: #ee626b;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    height: 50px;
+    line-height: 50px;
+    padding: 0px 30px;
+    border-radius: 25px;
+    transition: all .3s;
+}
+
+@media (max-width: 992px) {
+    .trending .main-button1, .cta::after, .most-played .main-button1, .related-games .main-button1 {
+        text-align: center;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 992px) {
+    .most-played .section-heading {
+        text-align: center;
+        margin-bottom: 10px !important;
+    }
+}
+</style>
+
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+    
+  </div>
+
+  <div class="section most-played">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="section-heading mt-3">
+        <h2>Application List</h2>
+
+     
+        </div>
+        </div>
+        <div class="col-lg-6">
+          <!--div class="main-button1">
+            <a href="#">View All</a>
+          </div-->
+        </div>
+        
+          </nav>
+            </div>
+        </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** --> 
+
+ 
+    
+  </div>
+
+  <div class="section most-played">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="section-heading mt-3">
+            
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <!--div class="main-button1">
+            <a href="#">View All</a>
+          </div-->
+        </div> 
+        
+        
+        
+         
+        
+        
+        
+
+        
+        
+        
+         
+        
+        
+        
+           <div class="col-lg-3 col-md-6 col-sm-6">   
+           <div class="item" style="border: 1px solid var(--bs-link-color);; padding: 10px; box-shadow: 5px 10px var(--bs-link-color);">  
+           <div class="thumb text-center">         
+           <a href="#"><img src="logo/imranvipvpn.png" style="width: 130px !important; height: 130px !important;" alt=""></a>  
+           <h5 class="mt-3">Imran Vip Vpn</h5>        
+           
+           
+           </div>
+           <hr>   
+           
+           <a type="button"
+           class="btn btn-primary btn-download mt-2 mb-2" 
+           href="https://gitlab.com/imran-software/Apps/-/raw/main/ImranVipVpn.apk"
+           target="_parent">Download</a>       
+           <a type="button" class="btn btn-primary mt-2 mb-2" 
+           href="https://ikingvipvpn.xyz/login" target="_blank">Reseller</a>  
+           <button type="button" class="btn btn-primary btn-copy" 
+           data-clipboard-text="https://gitlab.com/imran-software/Apps/-/raw/main/ImranVipVpn.apk"
+           title="Copy Imran Vip Vpn
+           Link"><i class="far fa-copy"></i></button>
+           
+       
+       
+     
+     
+     
+     
+     
+           </div>  
+           </div> 
+           <div 
+           
+           class="col-lg-3 col-md-6 col-sm-6">   
+           <div class="item" style="border: 1px solid var(--bs-link-color);; padding: 10px; box-shadow: 5px 10px var(--bs-link-color);">  
+           <div class="thumb text-center">         
+           <a href="#"><img src="logo/imranvipproxy.png" style="width: 130px !important; height: 130px !important;" alt=""></a>  
+           <h5 class="mt-3">Imran Vip Proxy</h5>        
+             
+           
+           </div>
+           <hr>   
+           
+           <a type="button"
+           class="btn btn-primary btn-download mt-2 mb-2" 
+           href="https://gitlab.com/imran-software/Apps/-/raw/main/VIPimranProxy.apk"
+           target="_parent">Download</a>       
+           <a type="button" class="btn btn-primary mt-2 mb-2" 
+           href="https://ikingvipvpn.xyz/login" target="_blank">Reseller</a>  
+           <button type="button" class="btn btn-primary btn-copy" 
+           data-clipboard-text="https://gitlab.com/imran-software/Apps/-/raw/main/VIPimranProxy.apk"
+           title="Copy Imran Vip Proxy
+           Link"><i class="far fa-copy"></i></button>
+           
+           
+           
+           
+           
+           
+           </div>  
+           </div> 
+           <div 
+           
+           class="col-lg-3 col-md-6 col-sm-6">   
+           <div class="item" style="border: 1px solid var(--bs-link-color);; padding: 10px; box-shadow: 5px 10px var(--bs-link-color);">  
+           <div class="thumb text-center">         
+           <a href="#"><img src="logo/imrantunnel.png" style="width: 130px !important; height: 130px !important;" alt=""></a>  
+           <h5 class="mt-3">Imran Tunnel</h5>        
+             
+           
+           </div>
+           <hr>   
+           
+           <a type="button"
+           class="btn btn-primary btn-download mt-2 mb-2" 
+           href="https://gitlab.com/imran-software/Apps/-/raw/main/Imran-Tunnel.apk"
+           target="_parent">Download</a>       
+           <a type="button" class="btn btn-primary mt-2 mb-2" 
+           href="https://ikingvipvpn.xyz/login" target="_blank">Reseller</a>  
+           <button type="button" class="btn btn-primary btn-copy" 
+           data-clipboard-text="https://gitlab.com/imran-software/Apps/-/raw/main/Imran-Tunnel.apk"
+           title="Copy Imran Tunnel
+           Link"><i class="far fa-copy"></i></button>
+     
+          
+     
+          
+   
+  
+           </div>  
+           </div> 
+           <div 
+           
+           class="col-lg-3 col-md-6 col-sm-6">   
+           <div class="item" style="border: 1px solid var(--bs-link-color);; padding: 10px; box-shadow: 5px 10px var(--bs-link-color);">  
+           <div class="thumb text-center">         
+           <a href="#"><img src="logo/ikingmax.png" style="width: 130px !important; height: 130px !important;" alt=""></a>  
+           <h5 class="mt-3">I King Max</h5>        
+             
+           
+           </div>
+           <hr>   
+           
+           <a type="button"
+           class="btn btn-primary btn-download mt-2 mb-2" 
+           href="https://gitlab.com/imran-software/Apps/-/raw/main/I_King_Max.apk"
+           target="_parent">Download</a>       
+           <a type="button" class="btn btn-primary mt-2 mb-2" 
+           href="https://ikingvipvpn.xyz/login" target="_blank">Reseller</a>  
+           <button type="button" class="btn btn-primary btn-copy" 
+           data-clipboard-text="https://gitlab.com/imran-software/Apps/-/raw/main/I_King_Max.apk"
+           title="Copy I King Max
+           Link"><i class="far fa-copy"></i></button>
+     
+       
+       
+       
+        
+         
+
+   
+   
+   
+   
+   
+
+           
+           
+           
+           
+           
+           
+  
+    
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+         
+         </div>   
+         </div>
+      </div>
+    </div>
+  </div>
+  
+  <!--div class="section cta">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5">
+          <div class="shop">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="section-heading">
+                  <h6>Our Applications</h6>
+                  <h2>Go Pre-Order Buy & Get Best <em>Prices</em> For You!</h2>
+                </div>
+                <p>Lorem ipsum dolor consectetur adipiscing, sed do eiusmod tempor incididunt.</p>
+                <div class="main-button">
+                  <a href="#">Shop Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 offset-lg-2 align-self-end">
+          <div class="subscribe">
+            <div class="row">
+              <div class="col-lg-12">
+                <div class="section-heading">
+                  <h6>NEWSLETTER</h6>
+                  <h2>Fast & Secure <em>Subscribe</em> Newsletter!</h2>
+                </div>
+                <div class="search-input">
+                  <form id="subscribe" action="#">
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Your email...">
+                    <button type="submit">Subscribe Now</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div-->
+  
+  
+
+  
+    <div class="section most-played">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-6">
+          <div class="section-heading mt-3">
+             © imranbuild
+       
+  
+
+  
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="dist/landing/vendor/jquery/jquery.min.js"></script>
+  <script src="dist/landing/vendor/bootstrap/js/bootstrap.min.js"></script>
+  <script src="dist/landing/assets/js/isotope.min.js"></script>
+  <script src="dist/landing/assets/js/owl-carousel.js"></script>
+  <script src="dist/landing/assets/js/counter.js"></script>
+  <script src="dist/landing/assets/js/custom.js"></script>
+  <script src="dist/js/clipboard.min.js"></script>
+  <script src="dist/js/scripts.js"></script>
+  <script src="npm/sweetalert2%4011"></script>
+  
+  <script>
+    $(function() {
+    	var clippy = new ClipboardJS('.btn-copy');
+    	clippy.on('success', function(e) {
+    	    $('.normal-modalize').modal('hide');
+    		Swal.fire({
+              title: "Link Copied!",
+              icon: "success"
+            }); e.clearSelection();
+    	}); var token = $("#app").data("token");
+    })
+  </script>
+  </body>
+</html>
